@@ -1,0 +1,20 @@
+Quick recap ke liye — agle baar jab bhi chalana ho:
+
+2. Backend:
+
+powershell
+cd C:\panchayat-portal\backend
+mvn spring-boot:run
+
+3. Frontend (naya terminal):
+
+powershell
+cd C:\panchayat-portal\frontend
+npm start
+
+Bas itna hi — dono terminal chalte rehne dena jab tak use karna ho.
+
+Agar aage koi feature add karna ho (jaise real payment gateway, SMS integration, ya kuch naya module), ya koi bug/error aaye, seedha bata dena — yahin se help kar dunga. All the best apne project ke liye! 🚀
+
+
+//last me project band karna ho to control + c dabavo
